@@ -1,0 +1,88 @@
+OSINT and Source Verification Framework
+
+Project Purpose
+
+This framework demonstrates a repeatable process for investigating claims, evaluating source credibility, identifying conflicting information, and distinguishing verified facts from unsupported statements.
+
+1. Source Identification
+
+Identify the original source of each claim whenever possible.
+
+Preferred sources include:
+
+- Government records and official public filings.
+- Court documents and legal archives.
+- Academic publications and institutional research.
+- Original historical documents.
+- Official company records and public announcements.
+- Reputable news organizations with identifiable sourcing.
+
+2. Source Reliability Assessment
+
+Evaluate each source using these criteria:
+
+Criterion| Evaluation Question
+Authority| Is the source qualified to establish this fact?
+Originality| Does it contain primary evidence or repeat another source?
+Accuracy| Can the information be independently corroborated?
+Date| Is the information current or historically appropriate?
+Transparency| Are authorship, methodology, and references available?
+Consistency| Does the information agree with other reliable evidence?
+
+3. Verification Process
+
+1. Identify the exact claim being investigated.
+2. Locate the earliest available source.
+3. Search for primary documentation.
+4. Compare independent sources.
+5. Check publication dates and relevant context.
+6. Identify contradictions or missing information.
+7. Record evidence supporting or challenging the claim.
+8. Assign a verification status.
+
+4. Verification Status
+
+Status| Meaning
+Verified| Supported by reliable evidence.
+Partially Verified| Some details are supported, but others remain uncertain.
+Unverified| Insufficient reliable evidence is available.
+Contradicted| Reliable evidence conflicts with the claim.
+Inconclusive| Available evidence does not support a clear determination.
+
+5. Evidence Documentation
+
+Each investigation should include:
+
+- Investigation ID
+- Original claim
+- Source title
+- Source URL or archival reference
+- Source publication date
+- Date accessed
+- Supporting evidence
+- Conflicting evidence
+- Verification status
+- Explanation and reviewer notes
+
+6. Advanced Research Areas
+
+Potential investigation areas include:
+
+- Local government filings and public records.
+- Historical legal documents and court archives.
+- Regional sports history and historical statistics.
+- Patent records and invention histories.
+- Corporate registrations and official disclosures.
+- Academic research and historical source verification.
+
+7. Research Integrity
+
+Do not treat search engine rankings, repeated claims, or AI-generated citations as proof.
+
+Distinguish primary sources from secondary reporting. Preserve relevant source references and explain uncertainty rather than presenting assumptions as facts.
+
+Project Status
+
+Verification framework established.
+
+Original investigative case studies and documented source comparisons will be added as research is completed.
